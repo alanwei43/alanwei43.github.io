@@ -1,2 +1,2 @@
-Sitemap: https://blog.alanwei.com/sitemap.xml
+Sitemap: https://blog.aw0.me/sitemap.xml
 User-agent: *

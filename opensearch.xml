@@ -4,8 +4,8 @@
   <ShortName>Alan&#39;s Blog</ShortName>
   <Description>Search Alan&#39;s Blog</Description>
   <InputEncoding>UTF-8</InputEncoding>
-  <Image width="16" height="16" type="image/x-icon">https://blog.alanwei.com/img/favicon.png</Image>
-  <Url type="text/html" method="get" template="https://blog.alanwei.com/search?q={searchTerms}"/>
-  <Url type="application/opensearchdescription+xml" rel="self" template="https://blog.alanwei.com/opensearch.xml" />
-  <moz:SearchForm>https://blog.alanwei.com/</moz:SearchForm>
+  <Image width="16" height="16" type="image/x-icon">https://blog.aw0.me/img/favicon.png</Image>
+  <Url type="text/html" method="get" template="https://blog.aw0.me/search?q={searchTerms}"/>
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://blog.aw0.me/opensearch.xml" />
+  <moz:SearchForm>https://blog.aw0.me/</moz:SearchForm>
 </OpenSearchDescription>
